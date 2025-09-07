@@ -1,0 +1,7 @@
+Nombres: Rodrigo Axel
+Apellidos: Pineda Arce
+Edad: 19 anos
+Estatura: 1.69 m
+Telefono: 9681204298
+Genero: Hombre
+
